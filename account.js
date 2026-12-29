@@ -27,21 +27,21 @@ window.PAGES["account"] = {
             <div class="form-field is-disabled">
               <label class="form-label" for="firstName">First Name</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="firstName" type="text" value="Ankit" disabled />
+                <input class="form-input" id="firstName" type="text" value="Peehu" disabled />
               </div>
             </div>
 
             <div class="form-field is-disabled">
               <label class="form-label" for="lastName">Last Name</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="lastName" type="text" value="Singh Tomar" disabled />
+                <input class="form-input" id="lastName" type="text" value="Chirwariya" disabled />
               </div>
             </div>
 
             <div class="form-field">
               <label class="form-label" for="accountEmail">Email Address (Notifications and Credly, not your login)*</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="accountEmail" type="email" value="sin90cos9@gmail.com" required />
+                <input class="form-input" id="accountEmail" type="email" value="" placeholder="Email address" required />
               </div>
             </div>
 
@@ -55,7 +55,7 @@ window.PAGES["account"] = {
             <div class="form-field is-disabled">
               <label class="form-label" for="dob">Date of Birth</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="dob" type="text" value="2007-03-22" disabled />
+                <input class="form-input" id="dob" type="text" value="" placeholder="YYYY-MM-DD" disabled />
                 <span class="form-trailing-icon" aria-hidden="true">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#b0b0b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
