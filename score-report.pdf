@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3544 >>
+stream
+BT /F2 34 Tf 0.130 0.180 0.240 rg 1 0 0 1 42.00 718.00 Tm (aws) Tj ET
+0.98 0.58 0.05 RG 2.8 w 1 J 40 708 m 68 696 96 696 119 708 c S
+0.98 0.58 0.05 RG 2.2 w 1 J 113 710 m 121 709 l 117 702 l S
+BT /F1 19 Tf 0.300 0.340 0.380 rg 1 0 0 1 140.00 725.00 Tm (training and) Tj ET
+BT /F1 19 Tf 0.300 0.340 0.380 rg 1 0 0 1 140.00 704.00 Tm (certification) Tj ET
+BT /F2 12.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 222.56 655.00 Tm (AWS Certified AI Practitioner) Tj ET
+BT /F2 12.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 238.45 623.00 Tm (Notice of Exam Results) Tj ET
+0.20 0.20 0.20 RG 0.8 w
+36 510 540 90 re S
+306 510 m 306 600 l S
+36 570 m 576 570 l S
+36 540 m 576 540 l S
+BT /F1 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 42.00 582.00 Tm (Candidate: Peehu Chirwariya) Tj ET
+BT /F1 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 312.00 582.00 Tm (Exam Date: 12/24/2026) Tj ET
+BT /F1 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 42.00 552.00 Tm (Candidate ID: AWS06497110) Tj ET
+BT /F1 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 312.00 552.00 Tm (Registration Number: 554843976) Tj ET
+BT /F1 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 42.00 522.00 Tm (Candidate Score: 690) Tj ET
+BT /F1 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 312.00 522.00 Tm (Pass/Fail: FAIL) Tj ET
+BT /F2 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 480.00 Tm (Congratulations! You have successfully completed the AWS Certified AI Practitioner and) Tj ET
+BT /F2 11.5 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 464.00 Tm (you are now AWS Certified.) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 434.00 Tm (The AWS Certified AI Practitioner \(AIF-C01\) has a scaled score between 100 and 1,000. The scaled) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 418.00 Tm (score needed to pass the exam is 700.) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 388.00 Tm (As a reminder, you are bound by the ) Tj ET
+BT /F1 11.2 Tf 0.090 0.450 0.720 rg 1 0 0 1 220.27 388.00 Tm (Candidate Code of Conduct) Tj ET
+0.090 0.450 0.720 RG 0.75 w 220.27 386.20 m 358.48 386.20 l S
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 358.48 388.00 Tm ( you accepted when taking your) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 372.00 Tm (exam, and you are expected to keep the contents of the examination secure. If you have any) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 356.00 Tm (questions or require assistance, please ) Tj ET
+BT /F1 11.2 Tf 0.090 0.450 0.720 rg 1 0 0 1 233.33 356.00 Tm (contact us) Tj ET
+0.090 0.450 0.720 RG 0.75 w 233.33 354.20 m 284.38 354.20 l S
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 284.38 356.00 Tm (.) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 324.00 Tm (Congratulations again on your achievement and the ability to claim the associated benefits, such) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 308.00 Tm (as digital badges and discount vouchers for future exams. To take advantage of the benefits) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 292.00 Tm (associated with your AWS Certified AI Practitioner certification, explore the "Benefits" section of) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 276.00 Tm (your ) Tj ET
+BT /F1 11.2 Tf 0.090 0.450 0.720 rg 1 0 0 1 60.90 276.00 Tm (AWS Certification Account) Tj ET
+0.090 0.450 0.720 RG 0.75 w 60.90 274.20 m 192.23 274.20 l S
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 192.23 276.00 Tm (.) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 240.00 Tm (Thank you,) Tj ET
+BT /F1 11.2 Tf 0.080 0.080 0.080 rg 1 0 0 1 36.00 216.00 Tm (AWS Training and Certification) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4045
+%%EOF
