@@ -1291,6 +1291,10 @@ button {
   min-height: 28px;
 }
 
+.history-card-banner.is-pass {
+  background-color: #118200;
+}
+
 .history-card-badge {
   position: absolute;
   top: 12px;
@@ -1304,6 +1308,10 @@ button {
   align-items: center;
   justify-content: center;
   color: #b75c49;
+}
+
+.history-card-badge.is-pass {
+  color: #118200;
 }
 
 .history-card-body {
