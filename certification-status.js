@@ -51,6 +51,7 @@ window.PAGES["certification-status"] = {
         <div class="filter-group-select">
           <select id="certGroupFilter" aria-label="Filter by Group">
             <option value="">Filter by Group</option>
+            <option value="FOUNDATIONAL">Foundational</option>
           </select>
           <svg class="select-caret" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <polygon points="6,9 18,9 12,15" />
@@ -119,7 +120,7 @@ window.PAGES["certification-status"] = {
             </div>
           </div>
 
-          <span id="paginationRange">1–0 / 0</span>
+          <span id="paginationRange">1–1 / 1</span>
 
           <div class="pagination-controls" aria-label="Pagination">
             <button class="page-btn" type="button" disabled aria-label="First page">
@@ -147,14 +148,53 @@ window.PAGES["certification-status"] = {
           </div>
         </div>
       </section>
+
+      <!-- Certification Cards Grid -->
+      <section class="history-cards-grid list-view" id="certCardsGrid" aria-label="Active certifications">
+        <article class="history-card">
+          <div class="history-card-banner" style="background-color: #118200;">Active</div>
+          <div class="history-card-badge" style="color: #118200;" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <div class="history-card-body">
+            <div class="history-card-group">FOUNDATIONAL</div>
+            <h3 class="history-card-title">AWS Certified AI Practitioner</h3>
+            <p class="history-card-code">AIF-C01</p>
+            <div class="history-card-meta">ACTIVE DATE<strong>2026-12-24</strong></div>
+            <div class="history-card-meta">EXPIRATION DATE<strong>2029-12-24</strong></div>
+            <div class="history-card-meta">VALIDATION CODE<strong>fb8b0bcc887a4444ac34f12a93e2c8cf</strong></div>
+          </div>
+          <div class="history-card-footer" style="justify-content: space-between; gap: 12px;">
+            <button
+              class="history-download-btn"
+              type="button"
+              id="downloadCertBtn"
+              title="Download certificate"
+              aria-label="Download certificate"
+              style="gap: 6px; font-size: 11px; font-weight: 600; color: #0073bb;"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download certificate</span>
+            </button>
+          </div>
+        </article>
+      </section>
     `;
   },
   onMount: function (container) {
+    const grid = container.querySelector("#certCardsGrid");
     const gridBtn = container.querySelector("#viewGridBtn");
     const listBtn = container.querySelector("#viewListBtn");
 
     function setView(mode) {
       const isGrid = mode === "grid";
+      grid.classList.toggle("list-view", !isGrid);
       gridBtn.classList.toggle("active", isGrid);
       gridBtn.setAttribute("aria-pressed", String(isGrid));
       listBtn.classList.toggle("active", !isGrid);
@@ -163,6 +203,15 @@ window.PAGES["certification-status"] = {
 
     gridBtn.addEventListener("click", () => setView("grid"));
     listBtn.addEventListener("click", () => setView("list"));
+
+    container.querySelector("#downloadCertBtn").addEventListener("click", () => {
+      const link = document.createElement("a");
+      link.href = "certificate.pdf";
+      link.download = "AWS_Certified_AI_Practitioner_Certificate.pdf";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    });
 
     container.querySelectorAll(".sort-option").forEach((btn) => {
       btn.addEventListener("click", () => {
