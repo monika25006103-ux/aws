@@ -16,7 +16,7 @@ window.PAGES["profile-questions"] = {
             <div class="form-field">
               <label class="form-label" for="recoveryEmail">Recovery email address *</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="recoveryEmail" type="email" value="ankit.25003041@kiet.edu" required />
+                <input class="form-input" id="recoveryEmail" type="email" value="" placeholder="Academic / recovery email" required />
               </div>
               <div class="form-meta-row">
                 <span class="form-helper">
@@ -28,7 +28,7 @@ window.PAGES["profile-questions"] = {
             <div class="form-field">
               <label class="form-label" for="secPet">What was the name of your first pet? *</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="secPet" type="text" value="lulu" required />
+                <input class="form-input" id="secPet" type="text" value="" placeholder="Answer" required />
               </div>
               <div class="form-meta-row">
                 <span class="form-helper">
@@ -40,7 +40,7 @@ window.PAGES["profile-questions"] = {
             <div class="form-field">
               <label class="form-label" for="secCity">In which city were you born? *</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="secCity" type="text" value="lulu" required />
+                <input class="form-input" id="secCity" type="text" value="" placeholder="Answer" required />
               </div>
               <div class="form-meta-row">
                 <span class="form-helper">
@@ -52,7 +52,7 @@ window.PAGES["profile-questions"] = {
             <div class="form-field">
               <label class="form-label" for="secConcert">What was the first concert you attended? *</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="secConcert" type="text" value="lulu" required />
+                <input class="form-input" id="secConcert" type="text" value="" placeholder="Answer" required />
               </div>
               <div class="form-meta-row">
                 <span class="form-helper">

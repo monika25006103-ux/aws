@@ -99,10 +99,10 @@ window.PAGES["address"] = {
               <div class="form-field">
                 <label class="form-label" for="addrPhone">Phone*</label>
                 <div class="form-control-wrap">
-                  <input class="form-input" id="addrPhone" type="tel" value="9696315564" maxlength="90" required />
+                  <input class="form-input" id="addrPhone" type="tel" value="" placeholder="Phone" maxlength="90" required />
                 </div>
                 <div class="form-meta-row">
-                  <span class="form-counter" data-counter-for="addrPhone">10/90</span>
+                  <span class="form-counter" data-counter-for="addrPhone">0/90</span>
                 </div>
               </div>
 
