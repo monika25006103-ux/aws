@@ -60,12 +60,12 @@ window.PAGES["certification-status"] = {
 
         <div class="view-toggle-group" role="group" aria-label="View mode">
           <button
-            class="view-toggle-btn"
+            class="view-toggle-btn active"
             type="button"
             id="viewGridBtn"
             title="Grid view"
             aria-label="Grid view"
-            aria-pressed="false"
+            aria-pressed="true"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="3" y="3" width="7" height="7" />
@@ -76,12 +76,12 @@ window.PAGES["certification-status"] = {
           </button>
           <span class="view-toggle-divider" aria-hidden="true"></span>
           <button
-            class="view-toggle-btn active"
+            class="view-toggle-btn"
             type="button"
             id="viewListBtn"
             title="List view"
             aria-label="List view"
-            aria-pressed="true"
+            aria-pressed="false"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="3" y="4" width="18" height="4" />
@@ -150,10 +150,10 @@ window.PAGES["certification-status"] = {
       </section>
 
       <!-- Certification Cards Grid -->
-      <section class="history-cards-grid list-view" id="certCardsGrid" aria-label="Active certifications">
+      <section class="history-cards-grid" id="certCardsGrid" aria-label="Active certifications">
         <article class="history-card">
-          <div class="history-card-banner" style="background-color: #118200;">Active</div>
-          <div class="history-card-badge" style="color: #118200;" aria-hidden="true">
+          <div class="history-card-banner is-pass">Active</div>
+          <div class="history-card-badge is-pass" aria-hidden="true">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <polyline points="20 6 9 17 4 12" />
             </svg>
