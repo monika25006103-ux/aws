@@ -158,7 +158,12 @@ window.PAGES["exam-history"] = {
     });
 
     container.querySelector("#downloadScoreBtn").addEventListener("click", () => {
-      alert("Score report PDF download (demo placeholder).");
+      const link = document.createElement("a");
+      link.href = "score-report.pdf";
+      link.download = "AWS_Certified_AI_Practitioner_Score_Report.pdf";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
     });
   }
 };
