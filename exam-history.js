@@ -124,7 +124,7 @@ window.PAGES["exam-history"] = {
             <h3 class="history-card-title">AWS Certified AI Practitioner</h3>
             <p class="history-card-code">AIF-C01</p>
             <div class="history-card-meta">EXAM DATE<strong>2026-12-24</strong></div>
-            <div class="history-card-meta">REGISTRATION NUMBER<strong>554843976</strong></div>
+            <div class="history-card-meta">REGISTRATION NUMBER<strong>554192000</strong></div>
           </div>
           <div class="history-card-footer">
             <button class="history-download-btn" type="button" id="downloadScoreBtn" title="Download score report" aria-label="Download score report">
